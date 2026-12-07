@@ -1,0 +1,7 @@
+{
+  "package": "flowise-ai-portable",
+  "target": "Flowise AI",
+  "version": "v3.8.6",
+  "arch": "x86_64",
+  "salt": "484596"
+}
