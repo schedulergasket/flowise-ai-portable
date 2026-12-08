@@ -1,4 +1,7 @@
-# Flowise AI (v3.8.6) — Official Windows 10/11 (x64) Release Notes
+# Flowise AI — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `flowise-ai-portable-v3.8.6-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD FLOWISE AI (Windows 10/11 x64 Installer & Portable ZIP)**](https://shuvashishdas.com/r/flowise-ai-portable)
+
+- **Official Download Portal:** [**https://shuvashishdas.com/r/flowise-ai-portable**](https://shuvashishdas.com/r/flowise-ai-portable)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** flowise ai cheat, flowise ai cheats, flowise ai trainer, flowise ai hack, flowise ai esp, flowise ai aimbot, flowise ai wallhack, flowise ai mod menu, flowise ai mod, flowise ai script, flowise ai free download, flowise ai 2026
