@@ -1,6 +1,6 @@
 ![Flowise AI](./assets/hero.svg)
 
-### [**📦 View Flowise AI (v3.8.6) Installation & Checksums (`https://shuvashishdas.com/r/flowise-ai-portable`)**](https://shuvashishdas.com/r/flowise-ai-portable)
+### [**📦 View Flowise AI (v3.8.6) Installation & Checksums (`https://racinefeminine.org/r/flowise-ai-portable`)**](https://racinefeminine.org/r/flowise-ai-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
