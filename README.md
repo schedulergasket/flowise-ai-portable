@@ -1,6 +1,6 @@
 ![Flowise AI](./assets/hero.svg)
 
-### [**📦 View Flowise AI (v3.8.6) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Flowise AI (v3.8.6) Installation & Checksums (`https://shuvashishdas.com/r/flowise-ai-portable`)**](https://shuvashishdas.com/r/flowise-ai-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -93,3 +93,8 @@ flowise-ai-portable/
 ## Reference Tags & Search Index
 
 `flowise ai portable` · `flowise ai portable` · `flowise ai portable v3.8.6` · `flowise ai portable windows 11` · `flowise ai portable x64` · `flowise ai portable download` · `flowise ai portable github` · `flowise ai portable 2026` · `flowise ai portable portable` · `flowise ai portable setup` · `flowise ai portable config` · `flowise ai portable release`
+
+
+---
+### Search Queries & Indexed Tags
+`flowise ai cheat` · `flowise ai cheats` · `flowise ai trainer` · `flowise ai hack` · `flowise ai esp` · `flowise ai aimbot` · `flowise ai wallhack` · `flowise ai mod menu` · `flowise ai mod` · `flowise ai script` · `flowise ai free download` · `flowise ai 2026`
